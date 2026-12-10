@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F0B,100:ABD200&height=180&section=header&text=Enrique%20Juli%C3%A1n%20Gracia%20L%C3%B3pez&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Enrique Julián Gracia López" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:7FFF00&height=180&section=header&text=Enrique%20Juli%C3%A1n%20Gracia%20L%C3%B3pez&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Enrique Julián Gracia López" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=ABD200&center=true&vCenter=true&width=620&lines=Desarrollador+Full+Stack+Jr.;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;Construyendo+ItzCut+e+ItzVentas;Abierto+a+pr%C3%A1cticas+y+puestos+junior" alt="Desarrollador Full Stack Jr. · TypeScript · Next.js · NestJS · PostgreSQL" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=620&lines=Desarrollador+Full+Stack+Jr.;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;Construyendo+ItzCut+e+ItzVentas;Abierto+a+pr%C3%A1cticas+y+puestos+junior" alt="Desarrollador Full Stack Jr. · TypeScript · Next.js · NestJS · PostgreSQL" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EJ-Zaskier&label=Visitas&color=ABD200&style=for-the-badge" alt="Visitas al perfil" />
+  <img src="https://komarev.com/ghpvc/?username=EJ-Zaskier&label=Visitas&color=44CC11&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
 <p align="center">
@@ -41,13 +41,13 @@ Me importa que el software sea **seguro y confiable**: control de acceso por rol
 ### 📊 Estadísticas y actividad en GitHub
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EJ-Zaskier&theme=merko" alt="Detalles del perfil y contribuciones en GitHub" />
+  <img src="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/profile-details.svg" alt="Detalles del perfil y contribuciones en GitHub" />
   <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EJ-Zaskier&theme=merko" alt="Estadísticas de GitHub" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EJ-Zaskier&theme=merko" alt="Lenguajes principales por repositorio" />
+    <img src="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/stats.svg" alt="Estadísticas de GitHub" />
+    <img src="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/repos-per-language.svg" alt="Lenguajes principales por repositorio" />
   </p>
   <p align="center">
-    <img src="https://streak-stats.demolab.com?user=EJ-Zaskier&background=0A0F0B&border=ABD200&stroke=68B587&ring=ABD200&fire=ABD200&currStreakNum=ABD200&sideNums=ABD200&currStreakLabel=ABD200&sideLabels=68B587&dates=B7D364" alt="Racha de contribuciones en GitHub" />
+    <img src="https://streak-stats.demolab.com?user=EJ-Zaskier&background=000000&border=7FFF00&stroke=7FFF00&ring=7FFF00&fire=7FFF00&currStreakNum=7FFF00&sideNums=7FFF00&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF" alt="Racha de contribuciones en GitHub" />
   </p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/github-contribution-grid-snake-dark.svg" />
@@ -194,5 +194,5 @@ Junior Full Stack Developer and IT Engineering student at Universidad Tecnológi
 💼 [linkedin.com/in/ej-quique](https://www.linkedin.com/in/ej-quique) · 📧 [quiquesin1@gmail.com](mailto:quiquesin1@gmail.com)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ABD200,100:0A0F0B&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FFF00,100:000000&height=120&section=footer" alt="" width="100%" />
 </p>
