@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=EJ-Zaskier&label=Visitas&color=1D4ED8&style=for-the-badge" alt="Visitas al perfil" />
+</p>
+
+<p align="center">
   <a href="#español">Español</a> · <a href="#english">English</a>
 </p>
 
@@ -32,6 +36,24 @@ Me importa que el software sea **seguro y confiable**: control de acceso por rol
 - 💈 Construyo **ItzCut**, un SaaS de reservas y pagos para barberías.
 - 🧾 Construyo **ItzVentas**, un punto de venta SaaS que sigue funcionando sin internet.
 - 📚 Estudio inglés (A2) y aprendo IA aplicada: Machine Learning clásico y modelos locales con Ollama.
+
+### 📊 Estadísticas y actividad en GitHub
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EJ-Zaskier&theme=tokyonight" alt="Detalles del perfil y contribuciones en GitHub" />
+  <p align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EJ-Zaskier&theme=tokyonight" alt="Estadísticas de GitHub" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EJ-Zaskier&theme=tokyonight" alt="Lenguajes principales por repositorio" />
+  </p>
+  <p align="center">
+    <img src="https://streak-stats.demolab.com?user=EJ-Zaskier&theme=tokyonight&hide_border=true" alt="Racha de contribuciones en GitHub" />
+  </p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/github-contribution-grid-snake.svg" />
+    <img alt="Animación de la serpiente recorriendo la gráfica de contribuciones" src="https://raw.githubusercontent.com/EJ-Zaskier/EJ-Zaskier/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
 ### 🛠️ Tecnologías
 
