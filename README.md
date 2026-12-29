@@ -26,11 +26,11 @@
 
 ### 👋 Sobre mí
 
-Estudiante de Ingeniería en Tecnologías de la Información en la Universidad Tecnológica de Tehuacán y desarrollador Full Stack Jr. Construyo aplicaciones web, móviles y de escritorio de punta a punta: interfaz, API, base de datos, pruebas y despliegue.
+Estudiante de Ingeniería en Tecnologías de la Información área desarrollo y gestión de software en la Universidad Tecnológica de Tehuacán y desarrollador Full Stack Jr. Construyo aplicaciones web, móviles y de escritorio de punta a punta: interfaz, API, base de datos, pruebas y despliegue.
 
 Me importa que el software sea **seguro y confiable**: control de acceso por roles, seguridad a nivel de base de datos (RLS), validación de datos, pruebas automatizadas y lógica que evita errores reales, como duplicar una venta por una mala conexión, vender más producto del que hay en inventario o perder centavos al calcular un total.
 
-**Busco prácticas profesionales o un puesto junior de medio tiempo o remoto**, compatible con mis estudios.
+**Busco prácticas profesionales o un puesto junior**, compatible con mis estudios.
 
 ### 🔭 Ahora mismo
 
